@@ -1,3 +1,14 @@
 Welcome to the poodr wiki!
 
-{% gist 4fe1d24fe318e05a4d78 %}
+```javascript
+var classExample = {
+  binded: function(){ console.info(this) }.bind(this),
+  unBinded: function(){ console.info(this) }
+}
+
+classExample.binded();
+// => Window {external: Object, chrome: Object, document: document, React: Object, ReactDOM: Object…}
+
+classExample.unBinded();
+// => Object { binded: function(){ console.info(this) }.bind(this), unBinded: function(){ console.info(this) }}
+```
